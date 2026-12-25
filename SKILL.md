@@ -1,102 +1,116 @@
 ---
 name: indie-game-positioning
 description: >-
-  Upstream positioning, single-wedge messaging, and first-minute payoff alignment
-  framework for video game marketing, store pages (App Store, Google Play, Steam,
-  itch.io), official websites, press releases, SEO/GEO comparison pillars, trailers,
-  community showcases, and marketing retrospectives (宣传, 宣发, 营销策略, 官网更新,
-  新闻稿, 商店页, 复盘). MUST be read BEFORE drafting game marketing copy, selecting
-  gameplay clips, updating landing pages, or diagnosing why promotion is not
-  converting. Synthesizes Al Ries & Jack Trout's Positioning (1972) and Jun Shen's
-  (@junchgaming) game positioning methodology with empirical launch lessons.
+  Upstream positioning, single-wedge messaging, first-minute Time-to-Appeal
+  alignment, playtest retention benchmarks, demo strategy, and launch distribution
+  framework for video games (宣传, 宣发, 营销策略, 官网更新, 新闻稿, 商店页, Steam,
+  App Store, Google Play, itch.io, 试玩版 Demo, 复盘, 游戏改造). MUST be read
+  BEFORE planning game marketing, writing store pages or landing pages, cutting
+  trailers, pitching press/creators, releasing demos, or diagnosing low conversion
+  and retention. Synthesizes Al Ries & Jack Trout (1972), Jun Shen (@junchgaming),
+  and Kirill Oreshkin (@KirillOresxma1 / Polden.gg $10M 19-game playbook).
 ---
 
-# Indie Game Positioning & First-Minute Payoff Gate
+# Indie Game Positioning, Playtest Gate & Launch Playbook
 
-> Source methodology: Al Ries & Jack Trout, *The Positioning Era Cometh* (*Advertising Age*, 1972) + Jun Shen (`@junchgaming`, Ex-Xbox / Ex-Riot Games, Co-founder of Joyous Node), *What If Figuring Out How to Sell Your Game Helps You Make a Better One?* (`https://x.com/junchgaming/status/2136263949914161228`, `2026-12-25`).
-> Deep case studies, Before/After tear-downs (single-wedge puzzle launch vs. multi-system persistent game slicing), and channel playbooks: [references/positioning-cases-and-playbooks.md](./references/positioning-cases-and-playbooks.md).
-
----
-
-## 1. Where This Skill Sits in the Promotion Stack
-
-Run this skill **upstream (Step 0)** before writing copy or cutting media:
-
-1. **`indie-game-positioning` (THIS SKILL — What 1 thing are we selling & how fast does the player touch it?)**
-2. **`viral-video-storytelling`** (How do we structure a video clip so thumbs stop and watch to the end?)
-3. **`social-media-growth-writing`** (How do we write stranger-first hooks and pace posts safely without shadowbans?)
-4. **`zh-copy-plain`** (How do we strip AI sentence shells from Chinese, Japanese, and English copy?)
+> Source methodology:
+> - **Al Ries & Jack Trout**, *The Positioning Era Cometh* (*Advertising Age*, 1972) — cognitive anchors & the 7-Up *"Un-Cola"* principle.
+> - **Jun Shen (`@junchgaming`)**, *What If Figuring Out How to Sell Your Game Helps You Make a Better One?* (`https://x.com/junchgaming/status/2136263949914161228`, `2026-12-25`) — 3 years of dev context vs. 3 seconds of attention, Time-to-Appeal, and positioning as a design filter.
+> - **Kirill Oreshkin (`@KirillOresxma1`, CEO of Polden.gg)**, *How to Market Your Indie Game on Steam* (`https://x.com/KirillOresxma1/status/2135688289533210785`, `2026-12-23`, 19 shipped indie games / ~$10M revenue / 100+ campaigns) — playtest median-playtime benchmarks, the treacherous demo asymmetry, screenshot diversity, and 100+ vertical creator outreach.
+>
+> Deep case studies, 7-stage Steam/Mobile execution numbers, and channel playbooks: [references/positioning-cases-and-playbooks.md](./references/positioning-cases-and-playbooks.md).
 
 ---
 
-## 2. The 5 Core Laws of Game Positioning
+## 1. Where This Skill Sits in the Stack
+
+Run this skill **upstream (Step 0)** for both **game design/onboarding reviews** and **marketing execution**:
+
+1. **`indie-game-positioning` (THIS SKILL — What 1 shelf slot do we own, is the build ready to show, and does click → fun connect in <60s?)**
+2. **`viral-video-storytelling`** (5-stage video storytelling psychology: `Stop → Stay → Feel → Finish → Send`)
+3. **`social-media-growth-writing`** (Stranger-first hooks & anti-shadowban human pacing)
+4. **`zh-copy-plain`** (Strip AI sentence shells across Chinese, Japanese, and English copy)
+
+---
+
+## 2. The 7 Core Laws (Product + Positioning)
 
 ### Law 1 — 3 Years of Context vs. 3 Seconds of Attention (Kill the Feature Buffet)
-Your game exists in two completely different places:
-- Inside the developer's head: years of world-building, interconnected systems, lore, roadmap phases, and sub-modes.
-- Inside a stranger's feed or store browse on a Saturday afternoon: **approximately 3 seconds** and one tiny open slot in memory.
+Your game exists in two places: years of interconnected systems inside your head, and **~3 seconds** in a stranger's feed or store browse.
+- **If the premise awkwardly mixes 6 unrelated genres from the start, no marketer can write good positioning.** Positioning only puts into words what is already clear in the game.
+- **One Asset = One Entry Wedge.** Never list 6–8 features in one hero section, trailer, or post. Get strangers through the door with **one** sharp hook; let them discover the remaining systems inside the game as a reward.
 
-**Hard Rule**:
-- **Never dump the full feature inventory into a single post, clip, or hero section.** Listing 6–8 features at once ("lake raising + ocean expeditions + gene morphs + pinball + fishing + daily puzzle + market + AI co-play") causes cognitive blur: the stranger remembers **zero** of them.
-- **One Asset = One Entry Wedge.** Someone does not need to appreciate *everything* you put into the game before finding *one* sharp reason to care. Get them through the door with one unforgettable hook; let them discover the rest inside the game as a pleasant surprise.
+### Law 2 — The "Un-Cola" Shelf Slot & Similar Games ≠ Competitors
+Package the essence of the game so it lands neatly on an existing shelf in the player's head (`[Familiar Game/Genre] + [1 Rule-Breaking Twist]`):
+- Examples: *Contraband Police* = *"Papers, Please in 3D"*; *Balatro* = *"A poker roguelike about building ridiculous card combos that break the rules of poker."*
+- **Similar Games Are Your Leverage, Never "Competitors"**: Your future buyers have *already* played those 2–3 closest reference games and actively want more on that shelf. Use those exact reference games to:
+  1. **Mine User Research for Free**: Read their positive & negative store reviews to learn what that audience craves and hates.
+  2. **Match Store Metadata**: Mirror their core tags and visual genre cues so store algorithms classify you onto the right shelf.
+  3. **Build Your Creator List & Launch Bundles**: Pitch the exact creators who covered them, and partner with their devs for cross-game **Release Bundles**.
 
-### Law 2 — The "Un-Cola" Cognitive Anchor (`Familiar Category + 1 Rule-Breaking Twist`)
-In an over-communicated market (Ries & Trout's 7-Up *"Un-Cola"* principle), you have very limited control over creating a brand-new mental category from scratch. The fastest way into a stranger's mind is through **what they already understand**.
-- **The Balatro Formula**: Do not spend 3 paragraphs explaining Joker multipliers, Planet cards, hand scaling, and probability math. Say: *"A poker roguelike about building ridiculous card combinations that let you break the rules of poker."* Anyone who knows poker and roguelikes knows in 2 seconds whether they want in.
-- **Separate Inspiration from Positioning**: The games that *inspired* you during development and the comparisons that *help a stranger understand your game in 2 seconds* are often two completely different sets of games. Always choose the stranger's mental anchor.
-- **Audit Both Comparison Red Flags**:
-  1. *Wrong-Genre Comparison*: If strangers repeatedly compare your game to a genre that has nothing to do with your actual experience, your visuals/first frame are broadcasting the wrong expectation — change the visual, not just the caption.
-  2. *Accurate Comparison Without a Wedge*: If strangers accurately compare you to a popular game they already own (e.g., *Melvor Idle*, *Paper Trail*, *Gorogoa*), you **must** have an immediate, concrete answer to: *"Why would someone who already enjoys that game specifically want to play mine?"* (e.g., *"0% official gear shop — 100% player-crafted economy"* or *"two-sided foldable sticky notes + dual-character page relays"*).
-
-### Law 3 — The 3-Second Silent Visual Proof
-Before launching any campaign, ask: **Can this appeal be demonstrated in a single screenshot, GIF, or 3–5 second gameplay sequence with the sound muted and zero explanatory text?**
-- Show the **action-and-consequence mechanic** directly on screen (e.g., a finger pulling a notebook page edge inward so two broken staircases snap into one road), free of desktop mouse cursors, black fade-ins, logo cards, or HUD clutter.
-- If a clip requires reading a paragraph of lore or system explanation before the screen makes sense, **do not publish it yet** — re-shoot the exact 4-second moment where the rule-breaking twist visibly happens.
+### Law 3 — 3-Second Silent Visual Proof & Screenshot Diversity
+Most game communication happens through video and images, not paragraphs:
+- **Silent 3-Second Clip Check**: The core twist must be legible in a 3–5s cursor-free gameplay sequence with sound muted and zero text explanation.
+- **Store Screenshot Diversity Rule**: Make store screenshots **as visually distinct from each other as possible** — every screenshot must show a **different color palette / environment AND a different mechanic** so the game reads as rich and expansive rather than one repetitive room.
+- **Store Copy Formula**:
+  - *Short Description*: `1-sentence Positioning + 1 unforgettable detail/splinter`.
+  - *Long Description*: Repeat `[Punchy Header] + [Animated GIF] + [2 lines of plain text]` for each core strength.
 
 ### Law 4 — Time-to-Appeal Alignment (Never Bury the Hook Under 20 Minutes of Game)
 > *"Sometimes, the most interesting part of a game is buried under a considerable amount of game."* — Jun Shen
 
-A marketing hook is a contract with the player's first 60 seconds:
-- Measure **Time-to-Appeal**: When a stranger clicks your link or downloads your game *because* of Hook X, **how many seconds and how many friction gates (signup, login, long intro text, early grind) stand between them and touching Hook X for themselves?**
-- **Hard Alignment Rules**:
-  1. **Never lead cold promotion with a mechanic buried 15–30 minutes deep** behind account registration or early-game chores unless the player can preview/touch it immediately.
-  2. **Match the Landing URL to the Promoted Wedge**: If a multi-system game has an instant zero-login playable slice (e.g., a standalone daily puzzle URL like `#wreck` or a 1-tap try-on preview), route cold traffic straight into that 3-second playable slice rather than a generic login wall.
-  3. **Feed Positioning Back Into Onboarding**: If your best marketing hook takes 20 minutes to reach in-game, flag it as a product/onboarding issue (e.g., add a first-minute preview, diegetic sketch hint, or zero-login trial) rather than blaming ad channels alone.
+- Count exact seconds and friction gates (account signup, lore walls, confusing menus, early chores) between a stranger clicking your link and **personally touching the exact mechanic your ad promised**.
+- For multi-system games, **give each audience its own zero-friction deep-link** (e.g., direct playable daily puzzle URL, 1-tap try-on morph preview) instead of dumping every visitor onto a generic login/tutorial wall.
 
-### Law 5 — Treat Positioning as a Testable Prototype Hypothesis
-Do not freeze positioning as corporate dogma, and do not wait until launch week to think about it:
-- **Hypothesis Loop**:
-  `Assume 1 specific appeal` → `Show 1 focused clip/page without over-explaining` → `Observe what strangers actually ask, bookmark, or recall` → `Update both next week's promotion AND next 10 hours of game polish`.
-- **Quality Signal Over Vanity Views**:
-  - Weak signal: Polite `"Looks cool! Good luck!"` replies or passive impressions with zero clicks/saves.
-  - Strong positioning signal: **Bookmark-to-like ratio > 1.0**, or strangers immediately asking **specific mechanical questions** (*"When you fold a corner over a sticky note, does the note fold with the page or stay on top?"*). When strangers ask how an edge case works, your 3-second visual successfully transferred the mental model of the game.
+### Law 5 — The Playtest Retention Gate (95% of First Builds Fail — Never Burn Creators Early)
+Announcement tests *marketing appeal*; playtesting tests *whether the game actually holds people*.
+- **In 95% of first playtests, the game is too hard and too confusing** (usually requiring 3–4 iteration waves to fix).
+- **Hard Benchmarks** (on a 40–60 min build with drop-off analytics + an exit-triggered browser survey):
+  - **Median Playtime**:
+    - `< 30 minutes` → **Disaster.** Stop external promotion immediately; fix first-minute clarity, difficulty spikes, and core loop pull.
+    - `~40 minutes` → Passable baseline for Wave 1; keep iterating.
+    - `> 50 minutes` (`70–80 min` ideal) → **Strong green light** (store algorithms also amplify high-median games).
+  - **Player Rating**: Aim for **≥ 90% scoring 4/5 or 5/5**, with **more 5s than 4s**.
+- **Iron Rule**: **NEVER send a build to influencers, streamers, or press until retention/clarity is 100% validated.** Creators who bounce off a confusing early build will not cover it and will never come back.
+
+### Law 6 — The "Treacherous Demo" Asymmetry (Match Trial Depth to Genre)
+Free demos and trials help some genres explode and cannibalize others:
+- **Long-Loop / Incremental / Sim / Strategy / Roguelike Games → ALWAYS Ship a Playable Demo / Instant Trial**: Players rarely commit from video alone; they convert *after* feeling the progression system pull them in.
+- **Short-Arc (1–2 Evening) Concept / Narrative / Puzzle Games → Guard Against the 20-Minute Gimmick Trap**: If a free demo lets players satisfy their curiosity about your core twist in 20 minutes (like Polden's *The Final Sentence*: 200k+ wishlists from a viral 20-min demo, followed by weak launch sales), they feel *"cool idea, I got the experience"* and don't buy. Keep short-game demos tightly cliffhangered right as a second-layer twist opens, or skip a public demo once wishlist velocity is already high.
+- **Open Playtest Caution**: Avoid leaving perpetual uncurated "Open Playtests" up on Steam — they burn early adopters without counting toward store *Trending Free* demo rankings.
+
+### Law 7 — 80/20 Distribution & Launch Multipliers
+- **Vertical Video Creators Drive 80%+ of Discovery**: TikTok, Reels, and YouTube Shorts gaming news creators drive the bulk of top-of-funnel traffic. Build a spreadsheet of **100+ vertical gaming news creators** who covered recently announced similar games and send a clean **1-link Press Kit** (trailer, raw vertical clips, distinct screenshots, 1-page pitch) **2 weeks before each beat**.
+- **Own-Channel Volume Reality**: If growing via your own short-video channels, plan for **30–50 single-wedge videos**, not 1–2 shots (while respecting platform human-pacing rules). If 10–15 clean single-wedge clips get zero saves/questions, fix the visual hook or game positioning — 100 clips won't brute-force an unclear premise.
+- **Quiet Weeks Beat Festival Noise**: Mega-festivals (like Steam Next Fest) average only `+10–20%` wishlists unless you are already surging externally; launching a demo during a quieter week earns more creator attention and *Trending Free* visibility.
+- **Launch Revenue Multipliers**: Ship with a **Deluxe / Supporter + Soundtrack Edition** (`+40–50%` over base price → typically **`+10%` total revenue**) and **cross-studio Bundles** with 2–3 loved similar games, followed post-launch by Major Updates paired with Daily Deals.
 
 ---
 
-## 3. Mandatory Pre-Promotion 7-Question Gate
+## 3. Mandatory Pre-Promotion & Product Readiness Gate
 
-Before shipping a new game landing page, store listing rewrite, press release, SEO/GEO comparison pillar, trailer, or social launch wave, fill out or verify these **7 Positioning Questions**:
+Before executing a major store update, website overhaul, demo launch, creator blast, or campaign, verify all **9 checks**:
 
-| # | Positioning Question | Pass Requirement |
+| # | Gate Dimension | Pass Criterion |
 |---|---|---|
-| **1. Current Perception** | If a stranger who saw this page/clip for 3 seconds described the game to a friend, what would they say it is? | Plain 1-sentence answer matching the real core loop (zero internal jargon). |
-| **2. 7-Day Single Memory** | What is the **ONE** thing we want them to remember a week from now? | Strictly **1** concrete hook (not a comma-separated list of 5 systems). |
-| **3. Cognitive Anchor** | Which 1–2 existing games or familiar categories will they compare this to, and are we comfortable with those expectations? | Honest player-facing anchor (e.g., *Monument Valley / Paper Trail*, *Melvor Idle*), never vague *"unique hybrid"*. |
-| **4. Switch / Co-Own Wedge** | Why would someone who already loves those reference games care specifically about ours? | One concrete unmet desire or structural splinter (e.g., `$4.99 zero-ad offline tactile notebook`, `0% official gear shop`). |
-| **5. Silent Visual Proof** | Which single screenshot, GIF, or 3–5s clip proves #2 and #4 without explanation? | Specific visual asset verified (bright Frame 0, zero cursor clutter, visible cause → effect). |
-| **6. Time-to-Appeal** | How many seconds after clicking does a new player experience #2 firsthand, and what gates stand in the way? | Direct deep-link or `< 60s` path to the promised mechanic; zero surprise login wall if "instant play" is implied. |
-| **7. Focus Filter** | What secondary features are we **deliberately leaving out** of this specific pitch so #2 lands cleanly? | Explicit list of omitted sub-features saved for in-game discovery or separate vertical pages. |
+| **1. Shelf Anchor** | Can a stranger place it in 2s via `[Familiar Game/Genre] + [1 Twist]`? | Concrete player-recognized anchor named; similar games' reviews mined. |
+| **2. Single Memory** | What **ONE** thing will they remember 7 days from now? | Strictly 1 hook per page/video/post (zero 6-feature buffet). |
+| **3. Switch Wedge** | Why play this if they already own the reference game? | Clear unmet desire or model edge (`$4.99 zero-ad offline`, `0% official gear shop`). |
+| **4. Silent 3s Visual** | Does 1 clip/GIF prove the twist muted, cursor-free, in 3–5s? | Verified bright Frame 0 + visible cause-and-effect mechanic. |
+| **5. Screenshot Contrast** | Does every store screenshot show a **new palette + new mechanic**? | 4–6 visually distinct shots; `Header + GIF + 2 lines` in long copy. |
+| **6. Time-to-Appeal** | Does clicking take the player to that exact promised hook in `< 60s`? | Direct deep-link or zero-friction first minute; zero surprise wall. |
+| **7. Playtest Health** | Is onboarding validated (`> 50m` median on PC/long-loop, low 5-min drop-off, `90%` 4–5★)? | Funnel drop-off checked **before** sending builds to creators/press. |
+| **8. Demo Fit** | Does our trial/demo create *hunger* rather than satisfying the gimmick in 20m? | Full loop pull for incremental/strategy; tight cliffhanger for short puzzle. |
+| **9. Creator & Bundle Kit** | Is a 1-link kit ready for 100+ vertical/genre creators + bundle peers? | Clips, GIFs, distinct screenshots, and 2-week lead outreach list ready. |
 
 ---
 
-## 4. The 48-Hour Stranger Recall Audit (For Diagnosis & Retrospectives)
+## 4. Combined Game + Marketing Diagnostic Protocol (For Retrospectives)
 
-Whenever a game's promotion gets views/replies that fail to convert into retained players (or during a marketing `复盘`):
-
-1. **Run the Silent Clip Test**: Show the store page, hero section, or 15–30s gameplay clip to someone unfamiliar with the project **without giving any verbal/text backstory**.
-2. **Wait 24–48 Hours**: Ask them to describe the game to a third person.
-3. **Diagnose the Gap**:
-   - *They couldn't describe what you actually do*: You violated **Law 1** (Feature Buffet) or **Law 3** (no clear silent visual cause-and-effect). Strip the pitch down to 1 mechanic.
-   - *They described a completely different genre*: You hit **Law 2 Red Flag 1** (visual anchor mismatch). Fix Frame 0 / hero screenshot.
-   - *They remembered a tiny detail you thought was minor*: Promote **that** detail into your next V2 hook — real audience memory beats developer theory.
-   - *They understood the hook, clicked, and bounced in 30 seconds*: You violated **Law 4** (Time-to-Appeal gap). Shorten the path from click to that exact mechanic.
+When asked to review or overhaul a game and its marketing (`复盘` / `改造计划`):
+1. **Audit Both Sides Together** — never treat "low traffic/conversion" as purely a copywriting problem or purely a code problem:
+   - *Top-of-Funnel Signal* (CTR, bookmark-to-like ratio, organic mechanical questions in comments): tests **Laws 1–3** (Positioning & Visual Hook).
+   - *First-Minute Entry* (`0s → 60s` from URL/install to first meaningful action): tests **Law 4** (Time-to-Appeal).
+   - *Session Depth* (`5m / 30m / 50m` median playtime, tutorial confusion, wave-1 drop-off): tests **Law 5** (95% First-Playtest Trap).
+   - *Monetization & Trial Boundary* (demo length, store price trust, Deluxe/Bundle setup): tests **Laws 6–7**.
+2. **Prioritize Fixes in Order**: `Fix First-Minute Confusion & Drop-Off Telemetry` → `Sharpen Single-Wedge Store/Site Doors` → `Scale 30–50 Own Clips + 100+ Creator Outreach`.

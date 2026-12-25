@@ -1,51 +1,43 @@
 # indie-game-positioning
 
-An agent skill that enforces **upstream single-wedge positioning**, **cognitive anchor clarity**, **3-second silent visual proof**, and **first-minute Time-to-Appeal alignment** before launching video game marketing, store pages (Steam, App Store, Google Play, itch.io), official websites, press releases, SEO/GEO comparison pages, trailers, or social campaigns.
+An agent skill that enforces **upstream single-wedge positioning**, **3-second silent visual proof**, **first-minute Time-to-Appeal alignment**, **playtest retention gates**, and **genre-matched demo & creator launch strategy** across video game development and marketing (Steam, App Store, Google Play, itch.io, web games, landing pages, press kits, and social/creator campaigns).
 
-Synthesizes Al Ries & Jack Trout's [*The Positioning Era Cometh*](https://adage.com/) (1972) and Jun Shen (`@junchgaming`)'s [*What If Figuring Out How to Sell Your Game Helps You Make a Better One?*](https://x.com/junchgaming/status/2136263949914161228) (`2026-12-25`) into an operational pre-promotion gate for AI coding and marketing agents.
+Synthesizes three battle-tested frameworks into one operational gate for AI coding and marketing agents:
+- **Al Ries & Jack Trout**, *The Positioning Era Cometh* (1972) — mental shelf slots, the 7-Up *"Un-Cola"* cognitive anchor, and sacrificing feature clutter.
+- **Jun Shen (`@junchgaming`)**, [*What If Figuring Out How to Sell Your Game Helps You Make a Better One?*](https://x.com/junchgaming/status/2136263949914161228) (`2026-12-25`) — 3 years of dev context vs. 3 seconds of player attention, Time-to-Appeal (*"don't bury the best part under 20 minutes of game"*), and positioning as a 10-hour dev priority filter.
+- **Kirill Oreshkin (`@KirillOresxma1`, CEO of Polden.gg)**, [*How to Market Your Indie Game on Steam*](https://x.com/KirillOresxma1/status/2135688289533210785) (`2026-12-23`, 19 shipped indie games / ~$10M revenue) — playtest median-playtime benchmarks, the treacherous demo asymmetry, store screenshot palette/mechanic diversity, 100+ vertical creator outreach, and release revenue multipliers.
 
-## Why This Skill Exists
+## What This Skill Enforces
 
-Most indie game marketing stalls for two upstream reasons — before copywriting or video editing even begins:
-
-1. **The Feature-Buffet Trap (3 Years of Context vs. 3 Seconds of Attention)**: Developers carry years of world-building and systems in their heads and try to pitch 6–8 features at once. A stranger scrolling a feed or store page on Saturday afternoon gives you **3 seconds** and remembers zero of them.
-2. **Burying the Hook Under 20 Minutes of Game**: Promising a compelling mechanic in an ad or post, then dropping first-time players behind login walls, lore dumps, or 20 minutes of early chores before they ever touch what got them to click.
-
-This skill enforces:
-
-- **5 Core Positioning Laws**:
-  1. *Kill the Feature Buffet*: One asset = **one** entry wedge; save secondary systems for in-game discovery.
-  2. *The "Un-Cola" Cognitive Anchor*: Frame through a genre/game strangers already understand + **1 rule-breaking twist** (the *Balatro* formula), separating personal dev inspirations from stranger-facing mental anchors.
-  3. *3-Second Silent Visual Proof*: Prove the twist in a single screenshot, GIF, or 3–5s cursor-free clip with sound muted and zero text explanation.
-  4. *Time-to-Appeal Alignment*: Route cold clicks directly to a `< 60s` playable experience of that exact hook (or flag onboarding friction as a design task).
-  5. *Positioning as a Testable Prototype Hypothesis*: Judge positioning by specific mechanical questions, bookmark-to-like ratios, and 48-hour recall — not polite `"Looks cool!"` replies.
-- **Mandatory 7-Question Pre-Promotion Gate**: Verifies current perception, 7-day single memory, cognitive anchor, switch/co-own wedge, silent visual proof, Time-to-Appeal path, and deliberately omitted sub-features.
-- **48-Hour Stranger Recall Audit**: Structured diagnostic for marketing retrospectives when views fail to convert into retained players.
+- **7 Core Product + Positioning Laws**:
+  1. *Kill the Feature Buffet*: 3 years of dev context vs. 3 seconds of stranger attention — one asset = **one** entry wedge.
+  2. *"Un-Cola" Shelf Slot & Similar Games ≠ Competitors*: `[Familiar Game] + [1 Twist]`; mine similar games' reviews, mirror their tags, pitch their creators, and bundle with them at launch.
+  3. *3-Second Silent Visual Proof & Screenshot Diversity*: Every store screenshot must show a **different color palette + different mechanic**; long copy uses `Header + GIF + 2 lines`.
+  4. *Time-to-Appeal Alignment*: Connect cold clicks to the exact promised mechanic in `< 60s` via zero-friction deep-links.
+  5. *Playtest Retention Gate (95% First-Build Rule)*: 95% of first builds are too hard/confusing; validate median playtime (`<30m` disaster, `>50m` strong) and `90%` 4–5★ ratings with exit surveys **before** sending builds to influencers.
+  6. *The "Treacherous Demo" Asymmetry*: Always ship demos/trials for long-loop incremental/strategy/sim games; tightly cliffhanger or skip demos for 1–2 evening concept/puzzle games to avoid satisfying curiosity in 20 minutes.
+  7. *80/20 Distribution & Release Multipliers*: 100+ vertical gaming news creators (TikTok/Reels/Shorts), 30–50 single-wedge own clips, quiet-week demo timing over crowded festival noise, and Deluxe/Soundtrack (`+10%` revenue) + cross-game Bundles.
+- **Mandatory 9-Point Pre-Promotion & Product Readiness Gate**
+- **Combined Game + Marketing Diagnostic Protocol** for retrospectives and overhaul plans.
 
 ## Companion Skills Stack
 
-Works upstream (Step 0) alongside:
 - [`baryon/viral-video-storytelling`](https://github.com/baryon/viral-video-storytelling) — 5-stage video storytelling gate (`Stop → Stay → Feel → Finish → Send`).
 - [`baryon/social-media-growth-writing`](https://github.com/baryon/social-media-growth-writing) — Stranger-first hooks and cross-platform anti-shadowban human pacing.
 
 ## Files
 
-- `SKILL.md` — 5 Positioning Laws, Mandatory 7-Question Pre-Promotion Gate, and 48-Hour Stranger Recall Audit.
-- `references/positioning-cases-and-playbooks.md` — Ries & Trout + Jun Shen source synthesis, Before/After launch tear-downs (single-wedge puzzle vs. multi-system game slicing matrix), and channel-by-channel single-wedge playbooks.
+- `SKILL.md` — 7 Core Laws, 9-Point Readiness Gate, and Combined Game + Marketing Diagnostic Protocol.
+- `references/positioning-cases-and-playbooks.md` — Full source synthesis (Ries & Trout, Jun Shen, Polden.gg 7-stage metrics), Before/After launch tear-downs, and channel playbooks.
 
 ## Install
 
 ```bash
-# Clone directly into your global skills directory
 git clone git@github.com:baryon/indie-game-positioning.git ~/.agents/skills/indie-game-positioning
 ```
 
-Or install via the skills CLI:
+Or via the skills CLI:
 
 ```bash
 npx skills add baryon/indie-game-positioning
 ```
-
-## Updating
-
-Because `~/.agents/skills/indie-game-positioning` is a Git repository, edit `SKILL.md` or `references/` and `git commit && git push` anytime to keep your positioning rules versioned across machines.
