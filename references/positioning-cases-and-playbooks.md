@@ -100,3 +100,36 @@ Empirical rules across 19 shipped indie games (~$10M revenue) and 100+ marketing
    - Target real comparison queries players already type, compare reference titles fairly, and wire the CTA straight to the `< 60s` playable slice matching that query.
 5. **Own Short-Video & Social Cadence**:
    - Commit to **30–50 single-wedge clips** across a campaign (one mechanic, edge case, or visual contrast per clip), paced humanly across days/weeks.
+
+---
+
+## 4. 2026 Indie Game Distribution Matrix (98 Platforms Across 10 Categories)
+
+Synthesized from Ryan Molina (`@ThatRyanMolina`, *Where to sell your indie game in 2026*, `2026-12-25`, `S = top picks · A = strong options · B = secondary markets · C = niche bets`), paired with build-compatibility guardrails:
+
+### A. Master Tier Table by Category
+
+| Category | `S` Tier (Primary) | `A` Tier (High-Leverage) | `B` Tier (Secondary / Community) | `C` Tier (Niche / Experimental) |
+|---|---|---|---|---|
+| **1. PC Desktop** | Steam (`partner.steamgames.com`) | Epic Games Store, itch.io, Microsoft Store, GOG | Mac App Store, Humble Store, Game Jolt, WeGame (CN), STOVE (KR), DLsite (JP) | IndieGala |
+| **2. Browser & HTML5** | Poki (`developers.poki.com`), CrazyGames (`developer.crazygames.com`) | Yandex Games, GameDistribution, Coolmath Games (`coolmathgames.com/submit-a-game`), GamePix, itch.io HTML5 (`itch.io/games/html5`) | Newgrounds, Kongregate, Armor Games, Addicting Games, GX.games, Lagged, Construct Arcade, MarketJS | Miniclip |
+| **3. Mobile & Tablets** | Google Play, Apple App Store | Samsung Galaxy Store, Huawei AppGallery | Amazon Fire Tablets, Epic Games Store Mobile, TapTap (`developer.taptap.io`), Xiaomi GetApps, ONE store (KR) | Indus Appstore, Aptoide |
+| **4. Subscriptions & Cloud** | Xbox Game Pass (`ID@Xbox`), Apple Arcade | PlayStation Plus, Netflix Games, Google Play Pass | Amazon Luna, GeForce NOW (Steam opt-in), Blacknut | — |
+| **5. Social & Embedded** | Roblox, Fortnite UEFN | Minecraft Marketplace, Discord Activities (`discord.com/developers`), WeChat Mini Games | Facebook Instant Games, Telegram Mini Apps, VRChat | Snapchat Lens Studio, Meta Horizon Worlds, Spawn.co |
+| **6. Consoles** | Switch 2, Switch, PlayStation 5 | Xbox Series X/S | PlayStation 4, Xbox One, Playdate, Nex Playground | Evercade |
+| **7. Smart TVs** | — | Amazon Fire TV, Android TV, Google TV, Apple TV | Samsung Smart TV, LG webOS, Roku | Vizio |
+| **8. VR & Mixed Reality** | Meta Quest | SteamVR, PlayStation VR2 | PICO, SideQuest, VIVEPORT | Apple Vision Pro |
+| **9. Direct Sales & Hosting** | — | Xsolla, Gumroad, Shopify, Cloudflare Pages | Lemon Squeezy, Payhip, Ko-fi, Patreon | — |
+| **10. Fantasy & Alt Hardware** | — | — | PICO-8 | WOWCube (has puzzle dev grants), GameTank, Analogue Pocket, TIC-80, Arduboy, Thumby, Gamebuino |
+
+### B. Operational Routing Rules (Avoiding Exclusivity & Monetization Traps)
+
+1. **Persistent Live-Service / Player-Economy Games**:
+   - **DO NOT** submit the full account/economy build to ad-SDK portals (`Poki`, `CrazyGames`, `GameDistribution`) — they prohibit external logins/checkouts and require ad-SDK exclusivity or revenue splits.
+   - **DO** extract pure client-side, zero-login 5-minute puzzle or arcade modes into relative-path (`base: './'`) static HTML5 `.zip` bundles:
+     - Upload playable `.zip` embeds directly to **`itch.io/games/html5`**, **`Newgrounds`**, and **`GX.games`** for top-of-funnel organic discovery with subtle end-screen brand attribution.
+     - Pitch non-violent spatial/logic puzzles to **`Coolmath Games`** for non-exclusive licensing deals.
+     - Adapt daily global-seed puzzles with shareable move/time cards into **`Discord Activities`** or **`Telegram Mini Apps`**.
+2. **Paid One-Time-Purchase Tactile / Narrative / Puzzle Games (`$3–$15`, Zero Ads, Zero IAP)**:
+   - **Zero-Code Mobile Upside**: Once live on Google Play as a paid, ad-free, IAP-free title, apply for **`Google Play Pass`**, publish a community store page on **`TapTap`**, and distribute the existing Android package to **`Amazon Fire Tablets`**, **`Samsung Galaxy Store`**, and **`Epic Games Store Mobile`**.
+   - **Desktop Expansion**: Export Windows + macOS builds to **`Steam`**, **`itch.io`**, and **`Mac App Store`** (applying Law 6's tight cliffhanger rule on any public demo so a 20-minute free build never exhausts a 2-hour puzzle game's core novelty).

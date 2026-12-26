@@ -6,9 +6,11 @@ description: >-
   framework for video games (宣传, 宣发, 营销策略, 官网更新, 新闻稿, 商店页, Steam,
   App Store, Google Play, itch.io, 试玩版 Demo, 复盘, 游戏改造). MUST be read
   BEFORE planning game marketing, writing store pages or landing pages, cutting
-  trailers, pitching press/creators, releasing demos, or diagnosing low conversion
-  and retention. Synthesizes Al Ries & Jack Trout (1972), Jun Shen (@junchgaming),
-  and Kirill Oreshkin (@KirillOresxma1 / Polden.gg $10M 19-game playbook).
+  trailers, pitching press/creators, releasing demos, choosing distribution stores
+  or HTML5 portals, or diagnosing low conversion and retention. Synthesizes Al Ries
+  & Jack Trout (1972), Jun Shen (@junchgaming), Kirill Oreshkin (@KirillOresxma1 /
+  Polden.gg $10M 19-game playbook), and Ryan Molina (@ThatRyanMolina 2026 98-platform
+  distribution matrix).
 ---
 
 # Indie Game Positioning, Playtest Gate & Launch Playbook
@@ -17,6 +19,7 @@ description: >-
 > - **Al Ries & Jack Trout**, *The Positioning Era Cometh* (*Advertising Age*, 1972) — cognitive anchors & the 7-Up *"Un-Cola"* principle.
 > - **Jun Shen (`@junchgaming`)**, *What If Figuring Out How to Sell Your Game Helps You Make a Better One?* (`https://x.com/junchgaming/status/2136263949914161228`, `2026-12-25`) — 3 years of dev context vs. 3 seconds of attention, Time-to-Appeal, and positioning as a design filter.
 > - **Kirill Oreshkin (`@KirillOresxma1`, CEO of Polden.gg)**, *How to Market Your Indie Game on Steam* (`https://x.com/KirillOresxma1/status/2135688289533210785`, `2026-12-23`, 19 shipped indie games / ~$10M revenue / 100+ campaigns) — playtest median-playtime benchmarks, the treacherous demo asymmetry, screenshot diversity, and 100+ vertical creator outreach.
+> - **Ryan Molina (`@ThatRyanMolina`)**, *Where to sell your indie game in 2026* (`https://x.com/ThatRyanMolina/status/2136500369614348742`, `2026-12-25`, 98 platforms across 10 categories rated `S / A / B / C`) — matching core builds vs. standalone 5-minute HTML5 slices to the right storefronts, portals, and subscription pools.
 >
 > Deep case studies, 7-stage Steam/Mobile execution numbers, and channel playbooks: [references/positioning-cases-and-playbooks.md](./references/positioning-cases-and-playbooks.md).
 
@@ -33,7 +36,7 @@ Run this skill **upstream (Step 0)** for both **game design/onboarding reviews**
 
 ---
 
-## 2. The 7 Core Laws (Product + Positioning)
+## 2. The 8 Core Laws (Product + Positioning + Distribution)
 
 ### Law 1 — 3 Years of Context vs. 3 Seconds of Attention (Kill the Feature Buffet)
 Your game exists in two places: years of interconnected systems inside your head, and **~3 seconds** in a stranger's feed or store browse.
@@ -85,11 +88,21 @@ Free demos and trials help some genres explode and cannibalize others:
 - **Quiet Weeks Beat Festival Noise**: Mega-festivals (like Steam Next Fest) average only `+10–20%` wishlists unless you are already surging externally; launching a demo during a quieter week earns more creator attention and *Trending Free* visibility.
 - **Launch Revenue Multipliers**: Ship with a **Deluxe / Supporter + Soundtrack Edition** (`+40–50%` over base price → typically **`+10%` total revenue**) and **cross-studio Bundles** with 2–3 loved similar games, followed post-launch by Major Updates paired with Daily Deals.
 
+### Law 8 — Storefront & Portal Channel-Fit (Core Build vs. Standalone HTML5 Slice)
+The same 5-minute puzzle or mechanic can earn ad/licensing revenue on web portals, drive organic discovery as an embedded HTML5 `.zip`, or sell as a premium download — **provided you match build architecture to portal rules**:
+- **Never Force a Persistent Account / Economy Game Into Ad Portals**: Top HTML5 ad portals (`Poki` [S], `CrazyGames` [S], `Yandex Games` [A], `GameDistribution` [A], `GamePix` [A]) require platform ad SDK integration, forbid external payment/account redirects, and often enforce exclusivity clauses.
+- **Export Pure Client-Side HTML5 Slices (`base: './'` `.zip`) for Web Discovery & Licensing**:
+  - Upload self-contained, zero-backend 5-minute puzzle/arcade slices directly to **`itch.io/games/html5` [A]** (embedded playable builds unlock itch's high-traffic HTML5 browse charts, outperforming external-link stubs by 10×+), **`Newgrounds` [B]**, and **`GX.games` [B]**.
+  - Pitch non-violent spatial/logic web puzzles to **`Coolmath Games` [A]** for non-exclusive licensing fees, and wrap daily global-seed puzzles with shareable scorecards for **`Discord Activities` [A]** or **`Telegram Mini Apps` [B]**.
+- **Stack Subscription Pools & Tablet/Community Stores for Zero-Ad Paid Games**:
+  - Paid mobile games with **zero ads and zero IAP** already on Google Play qualify with zero code changes for **`Google Play Pass` [A]** (engagement-based recurring revenue), and can pitch **`Apple Arcade` [S]** / **`Netflix Games` [A]** pre-launch.
+  - Reuse existing mobile/desktop builds across **`TapTap` [B]** (high-intent paid indie discovery), **`Amazon Fire Tablets` [B]** & **`Samsung Galaxy Store` [A]** (family/tablet buyers seeking offline ad-free games), **`Epic Games Store Mobile` [B]**, regional PC/mobile stores (`STOVE` Korea, `DLsite` Japan), and **`Steam` [S]** + **`Mac App Store` [B]**.
+
 ---
 
 ## 3. Mandatory Pre-Promotion & Product Readiness Gate
 
-Before executing a major store update, website overhaul, demo launch, creator blast, or campaign, verify all **9 checks**:
+Before executing a major store update, website overhaul, demo launch, creator blast, or campaign, verify all **10 checks**:
 
 | # | Gate Dimension | Pass Criterion |
 |---|---|---|
@@ -102,6 +115,7 @@ Before executing a major store update, website overhaul, demo launch, creator bl
 | **7. Playtest Health** | Is onboarding validated (`> 50m` median on PC/long-loop, low 5-min drop-off, `90%` 4–5★)? | Funnel drop-off checked **before** sending builds to creators/press. |
 | **8. Demo Fit** | Does our trial/demo create *hunger* rather than satisfying the gimmick in 20m? | Full loop pull for incremental/strategy; tight cliffhanger for short puzzle. |
 | **9. Creator & Bundle Kit** | Is a 1-link kit ready for 100+ vertical/genre creators + bundle peers? | Clips, GIFs, distinct screenshots, and 2-week lead outreach list ready. |
+| **10. Channel & Slice Fit** | Are we shipping the right build shape to each storefront/portal without exclusivity conflicts? | Standalone `.zip` for HTML5 portals; zero-ad paid builds pitched to Play Pass / TapTap / tablet & PC stores. |
 
 ---
 
